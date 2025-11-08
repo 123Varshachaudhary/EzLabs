@@ -1,0 +1,19 @@
+{
+	"info": {
+		"_postman_id": "829089fe-7474-4528-a428-97b9cf79e7ba",
+		"name": "New Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47640236",
+		"_collection_link": "https://www.postman.com/restless-astronaut-41451/workspace/book-seller/collection/47640236-829089fe-7474-4528-a428-97b9cf79e7ba?action=share&source=collection_link&creator=47640236"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
